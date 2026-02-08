@@ -1,0 +1,16 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > pidgey
+Throwing a Pokeball at pidgey...
+pidgey was caught!
+You may now inspect it with the inspect command.
+Pokedex > caterpie
+Throwing a Pokeball at caterpie...
+caterpie was caught!
+You may now inspect it with the inspect command.
+Pokedex > Your Pokedex:
+ - pidgey
+ - caterpie
+Pokedex > 
